@@ -1,0 +1,83 @@
+.button {
+  display: inline-block;
+  position: relative;
+  border: 1px solid #babfc3;
+  border-radius: 3px;
+  padding: 0.438rem 1rem;
+  font-weight: 600;
+  color: inherit;
+  background-color: white;
+  border-top-color: #c9cccf;
+  border-bottom-color: #babfc4;
+}
+
+.button:hover {
+  text-decoration: none;
+  background-color: rgba(201, 204, 207, 0.05);
+}
+
+.button.primary {
+  background-color: var(--primary);
+  border: 0;
+  color: white;
+  -webkit-box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05), inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+          box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05), inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+}
+
+.button.primary:hover {
+  background-color: #006e52;
+}
+
+.button.danger {
+  background-color: var(--critical);
+  border: 0;
+  color: white;
+  -webkit-box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05), inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+          box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05), inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+}
+
+.button.danger:hover {
+  background-color: #bc2200;
+}
+
+.button.outline.interactive {
+  border-color: var(--interactive);
+  color: var(--interactive);
+}
+
+.button.outline.interactive:hover {
+  background-color: #e6eef9;
+}
+
+.button.outline.danger {
+  background-color: transparent;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+  border-color: var(--critical);
+  color: var(--critical);
+}
+
+.button.outline.danger:hover {
+  background-color: #fff4f4;
+}
+
+.button.loading {
+  background-color: var(--divider);
+}
+
+.button.loading:hover {
+  background-color: var(--divider);
+}
+
+.button.loading span {
+  opacity: 0;
+}
+
+.button.loading svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin-top: -1rem;
+  margin-left: -1rem;
+}
+/*# sourceMappingURL=Button.css.map */

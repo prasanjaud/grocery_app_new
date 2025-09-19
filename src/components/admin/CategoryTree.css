@@ -1,0 +1,50 @@
+.category-tree-container {
+  background-color: #fff;
+  z-index: 100;
+  border-color: #c9cccf;
+  padding: 10px;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  max-height: 250px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.skeleton-wrapper-category-tree {
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+
+.skeleton-wrapper-category-tree .skeleton:empty {
+  width: 100%;
+  height: 30px;
+  border-radius: 3px;
+  cursor: progress;
+  background: -webkit-gradient(linear, left top, right top, from(transparent), color-stop(#f7f6f6), to(transparent)), -webkit-gradient(linear, left top, left bottom, from(#eee), to(#eee));
+  background: linear-gradient(0.25turn, transparent, #f7f6f6, transparent), linear-gradient(#eee, #eee);
+  background-repeat: no-repeat;
+  -webkit-animation: loading 1.5s infinite;
+          animation: loading 1.5s infinite;
+}
+
+@-webkit-keyframes loading {
+  to {
+    background-position: 315px 0, 0 0, 0 190px, 50px 195px;
+  }
+}
+
+@keyframes loading {
+  to {
+    background-position: 315px 0, 0 0, 0 190px, 50px 195px;
+  }
+}
+/*# sourceMappingURL=CategoryTree.css.map */

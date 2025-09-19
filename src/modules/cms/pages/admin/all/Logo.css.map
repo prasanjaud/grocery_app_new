@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,KAAK,CAAC;EACJ,OAAO,EAAE,IAAI;CAUd;;AAXD,AAEE,KAFG,CAEH,CAAC,CAAC;EACA,UAAU,EAAE,MAAM;EAClB,KAAK,EAAE,cAAc;EACrB,OAAO,EAAE,GAAG;CAKb;;AAVH,AAMI,KANC,CAEH,CAAC,CAIC,GAAG,CAAC;EACF,KAAK,EAAE,MAAM;EACb,MAAM,EAAE,QAAQ;CACjB",
+    "sources": [
+        "Logo.scss"
+    ],
+    "names": [],
+    "file": "Logo.css"
+}

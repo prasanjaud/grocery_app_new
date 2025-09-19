@@ -1,0 +1,37 @@
+.collection-list-skeleton {
+  width: 100%;
+}
+
+.collection-list-skeleton .collection-skeleton-item {
+  padding: 0.625rem 0;
+}
+
+.collection-list-skeleton .skeleton-pulse {
+  -webkit-animation: skeletonPulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+          animation: skeletonPulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@-webkit-keyframes skeletonPulse {
+  0% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0.6;
+  }
+}
+
+@keyframes skeletonPulse {
+  0% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0.6;
+  }
+}
+/*# sourceMappingURL=CollectionSelector.css.map */

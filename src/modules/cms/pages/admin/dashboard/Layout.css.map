@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,aAAa,CAAC;EACZ,SAAS,EAAE,OAAO;CACnB;;AACD,AAAA,mBAAmB,CAAC;EAClB,SAAS,EAAE,OAAO;EAClB,MAAM,EAAE,aAAa;CACtB",
+    "sources": [
+        "Layout.scss"
+    ],
+    "names": [],
+    "file": "Layout.css"
+}

@@ -1,0 +1,73 @@
+.order-activities {
+  margin-top: 1.25rem;
+}
+
+.order-activities h3.title {
+  font-size: 1rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--divider);
+  font-weight: 600;
+}
+
+.order-activities span.dot {
+  display: block;
+  width: 0.813rem;
+  height: 0.813rem;
+  background-color: var(--border);
+  border-radius: 100%;
+  z-index: 51;
+  border: 2px solid white;
+}
+
+.order-activities div.comment {
+  -webkit-box-flex: 1;
+      -ms-flex: 1 1 auto;
+          flex: 1 1 auto;
+  padding: 0 1.5rem;
+}
+
+.order-activities .customer-notified {
+  display: block;
+  color: var(--border);
+  font-style: italic;
+}
+
+.order-activities span.time {
+  color: var(--border);
+}
+
+.order-activities li.group {
+  margin-top: 3.125rem;
+}
+
+.order-activities li.group :first-child {
+  margin-top: 0;
+}
+
+.order-activities li.group > span {
+  text-transform: uppercase;
+  padding-left: 1.75rem;
+  color: var(--border);
+}
+
+.order-activities li.group ul {
+  margin-top: 1.25rem;
+}
+
+.order-activities > ul {
+  position: relative;
+  padding: 1.25rem 0;
+  margin-top: 1.25rem;
+}
+
+.order-activities > ul::after {
+  content: '';
+  position: absolute;
+  display: block;
+  height: 100%;
+  width: 3px;
+  top: 0;
+  left: calc(0.65rem - 1.5px);
+  background-color: var(--divider);
+}
+/*# sourceMappingURL=Activities.css.map */

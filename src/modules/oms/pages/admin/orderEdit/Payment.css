@@ -1,0 +1,22 @@
+.summary-row {
+  display: -ms-grid;
+  display: grid;
+  grid-gap: 0.531rem;
+  -ms-grid-columns: 8.75rem auto;
+      grid-template-columns: 8.75rem auto;
+}
+
+.summary-row > div {
+  display: -ms-grid;
+  display: grid;
+  grid-gap: 0.531rem;
+  -ms-grid-columns: 1fr auto;
+      grid-template-columns: 1fr auto;
+}
+
+.summary-wrapper {
+  display: -ms-grid;
+  display: grid;
+  grid-row-gap: 0.531rem;
+}
+/*# sourceMappingURL=Payment.css.map */

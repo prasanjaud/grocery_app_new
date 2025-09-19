@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AACE,SADO,CACP,UAAU,CAAC;EACT,aAAa,EAAE,IAAI;EACnB,UAAU,EAAE,MAAM;CAKnB;;AARH,AAII,SAJK,CACP,UAAU,CAGR,GAAG,CAAC;EACF,KAAK,EAAE,IAAI;EACX,MAAM,EAAE,IAAI;CACb",
+    "sources": [
+        "NavigationItem.scss"
+    ],
+    "names": [],
+    "file": "NavigationItem.css"
+}

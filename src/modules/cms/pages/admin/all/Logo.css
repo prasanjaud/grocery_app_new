@@ -1,0 +1,19 @@
+.logo {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.logo a {
+  -ms-flex-item-align: center;
+      -ms-grid-row-align: center;
+      align-self: center;
+  color: var(--primary);
+  padding: 3px;
+}
+
+.logo a svg {
+  width: 2.5rem;
+  height: 1.875rem;
+}
+/*# sourceMappingURL=Logo.css.map */

@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAEI,kBAFc,CAChB,oBAAoB,CAClB,CAAC,AAAA,MAAM,CAAC;EACN,KAAK,EAAE,kBAAkB;EACzB,eAAe,EAAE,SAAS;CAC3B",
+    "sources": [
+        "SettingMenu.scss"
+    ],
+    "names": [],
+    "file": "SettingMenu.css"
+}

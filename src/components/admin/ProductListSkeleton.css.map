@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,sBAAsB,CAAC;EACrB,KAAK,EAAE,IAAI;CASZ;;AAVD,AAGE,sBAHoB,CAGpB,sBAAsB,CAAC;EACrB,OAAO,EAAE,UAAU;CACpB;;AALH,AAOE,sBAPoB,CAOpB,eAAe,CAAC;EACd,SAAS,EAAE,aAAa,CAAC,IAAI,CAAC,4BAA4B,CAAC,QAAQ;CACpE;;AAGH,UAAU,CAAV,aAAU;EACR,EAAE;IACA,OAAO,EAAE,GAAG;;EAEd,GAAG;IACD,OAAO,EAAE,GAAG;;EAEd,IAAI;IACF,OAAO,EAAE,GAAG",
+    "sources": [
+        "ProductListSkeleton.scss"
+    ],
+    "names": [],
+    "file": "ProductListSkeleton.css"
+}
